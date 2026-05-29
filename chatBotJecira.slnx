@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="ChatBotJecira.App/ChatBotJecira.App.csproj" Id="aff99dd0-5f3d-49ba-8cf5-f3363a5efd99" />
   <Project Path="ChatBotJecira.Core/ChatBotJecira.Core.csproj" Id="71cfd15e-4bd8-4bc3-9c94-66fc2db07e3d" />
   <Project Path="chatBotJecira/chatBotJecira.csproj" />
 </Solution>
