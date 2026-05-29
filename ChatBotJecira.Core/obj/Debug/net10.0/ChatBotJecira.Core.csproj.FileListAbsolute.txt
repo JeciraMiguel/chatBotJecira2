@@ -1,0 +1,11 @@
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.Core\bin\Debug\net10.0\ChatBotJecira.Core.deps.json
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.Core\bin\Debug\net10.0\ChatBotJecira.Core.dll
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.Core\bin\Debug\net10.0\ChatBotJecira.Core.pdb
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.Core\obj\Debug\net10.0\ChatBotJecira.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.Core\obj\Debug\net10.0\ChatBotJecira.Core.AssemblyInfoInputs.cache
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.Core\obj\Debug\net10.0\ChatBotJecira.Core.AssemblyInfo.cs
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.Core\obj\Debug\net10.0\ChatBotJecira.Core.csproj.CoreCompileInputs.cache
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.Core\obj\Debug\net10.0\ChatBotJecira.Core.dll
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.Core\obj\Debug\net10.0\refint\ChatBotJecira.Core.dll
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.Core\obj\Debug\net10.0\ChatBotJecira.Core.pdb
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.Core\obj\Debug\net10.0\ref\ChatBotJecira.Core.dll

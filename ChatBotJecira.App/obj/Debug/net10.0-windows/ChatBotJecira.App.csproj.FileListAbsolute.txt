@@ -18,3 +18,9 @@ C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.App\obj\Debug\net1
 C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.App\obj\Debug\net10.0-windows\ChatBotJecira.App.pdb
 C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.App\obj\Debug\net10.0-windows\ChatBotJecira.App.genruntimeconfig.cache
 C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.App\obj\Debug\net10.0-windows\ref\ChatBotJecira.App.dll
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.App\bin\Debug\net10.0-windows\Assets\Voicegreeting.wav
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.App\bin\Debug\net10.0-windows\ChatBotJecira.Core.dll
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.App\bin\Debug\net10.0-windows\ChatBotJecira.Core.pdb
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.App\obj\Debug\net10.0-windows\ChatBotJecira.App.csproj.AssemblyReference.cache
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.App\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\Pc\Desktop\Programação\chatBotJecira\ChatBotJecira.App\obj\Debug\net10.0-windows\ChatBotJ.9CB50E94.Up2Date

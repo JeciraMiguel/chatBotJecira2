@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ChatBotJecira.App")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b8ad012dc3a9eeba65264c725132271a1976ae72")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f68664b51a2a83700cdaa6b502d48fa8d01ce51")]
 [assembly: System.Reflection.AssemblyProductAttribute("ChatBotJecira.App")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ChatBotJecira.App")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
