@@ -1,0 +1,44 @@
+{
+  "responses": [
+    {
+      "keywords": ["hello", "hi", "hey"],
+      "reply": "Hi there! I'm ChatBotJecira. Ask me about passwords, phishing, safe browsing, or academic topics if you're a professor.",
+      "roles": ["general", "professor"]
+    },
+    {
+      "keywords": ["password", "passwords", "strong password", "password manager"],
+      "reply": "Use long unique passwords (12+ chars) with uppercase, lowercase, numbers and symbols. Use a reputable password manager to generate and store them safely.",
+      "roles": ["general", "professor"]
+    },
+    {
+      "keywords": ["phish", "phishing", "scam email", "suspicious email"],
+      "reply": "Phishing emails often ask for urgent action or credentials. Check sender addresses, hover links before clicking, and when in doubt, verify by other channels.",
+      "roles": ["general", "professor"]
+    },
+    {
+      "keywords": ["update", "software update", "patch"],
+      "reply": "Keep your operating system and applications updated. Enable automatic updates where possible to patch security vulnerabilities.",
+      "roles": ["general", "professor"]
+    },
+    {
+      "keywords": ["safe browsing", "browser", "malware"],
+      "reply": "Use an up-to-date browser, avoid unknown downloads, and consider enabling pop-up and script blockers. Antivirus with real-time protection helps too.",
+      "roles": ["general", "professor"]
+    },
+    {
+      "keywords": ["assessment", "rubric", "grading", "assignment", "project"],
+      "reply": "For assessments: provide clear rubrics, examples of expected work, and consider academic integrity checks. Use consistent grading criteria and give formative feedback.",
+      "roles": ["professor"]
+    },
+    {
+      "keywords": ["academic integrity", "cheating", "plagiarism"],
+      "reply": "Promote academic integrity by defining expectations, using plagiarism detection, designing assessments that encourage original work, and educating students on proper citation.",
+      "roles": ["professor"]
+    },
+    {
+      "keywords": ["purpose", "what can you do", "what is your purpose"],
+      "reply": "I help users learn good cybersecurity habits and assist professors with academic-security related guidance for assessments and rubrics.",
+      "roles": ["general", "professor"]
+    }
+  ]
+}
